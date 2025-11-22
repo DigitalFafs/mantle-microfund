@@ -1,18 +1,25 @@
-# Mantle MicroFund
+# Invoice Yield Vault & Attestation System
 
-MVP: fractionalized invoice financing (Hackathon entry).
+A decentralized system for managing invoices, attestations, and yield-bearing vaults.
 
-Contracts:
-- contracts/InvoiceToken.sol
-- contracts/YieldVault.sol
-- contracts/Attestation.sol
+## Contracts
+| Contract         | Address                                   |
+|------------------|-------------------------------------------|
+| InvoiceToken      | `0x6f83D7f8937D7Ed734C6664E11ae3352901A5dc9` |
+| YieldVault       | `0x43f81c7Cade8A29004F4C8033040100D00DcEd2B` |
+| Attestation      | `0xAa878ca18FEE75C9674a6C545671042282eC5d3C` |
 
-Compiler: Solidity ^0.8.20
-Testnet used: Mantle Testnet (chainId: 5001)
+## Key Features
+- **InvoiceToken**: ERC-20 token for invoices.
+- **YieldVault**: Earn yield on deposited tokens.
+- **Attestation**: Verify invoices on-chain.
 
-Next steps:
-- Deploy contracts to Mantle testnet
-- Add deployed addresses and tx hashes here
-- Build frontend (React + ethers.js) for demo
+## How to Use
+1. **Deploy** (Done! See `DEPLOY.md`).
+2. **Test**:
+   - Mint `InvoiceToken`.
+   - Deposit into `YieldVault`.
+   - Create/verify attestations.
+3. **Integrate**: Use in dApps for invoice financing.
 
-Author: DavidFafs
+---
